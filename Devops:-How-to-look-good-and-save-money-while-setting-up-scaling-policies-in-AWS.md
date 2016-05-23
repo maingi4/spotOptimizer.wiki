@@ -1,6 +1,3 @@
-Devops: How to look good and save money while setting up scaling policies in AWS
-================================================================================
-
 Setting up scaling can be dead simple or heavily complicated, chances are though that if you agreed with any of those statements you are doing something wrong. Scaling an application effectively has many facets and it usually starts with the application itself, a devops or a developer can’t do this alone. In this post though I’m going to assume you have scaling in place, instead I’m going to talk about how (and where) to leverage AWS spot instances in your scaling strategy to scale effectively while reducing risk to near zero because of using spot instances.
 
 Let’s get some basic rights first.
