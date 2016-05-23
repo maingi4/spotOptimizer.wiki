@@ -27,7 +27,7 @@ Hybrid Scaling Strategy with Spot, Reserved and On Demand Instances
 
 Coming to the point, the way to save money in cloud is to actually have a hybrid scaling strategy where a typical scaling strategy is in place (like one stated above) with a auto scale group, with reserved instances for whatever minimum are run during a typical day, combined with another auto scaling group which produces spot instances in a predictable fashion.
 
-![hybrid strategy depiction](https://s3.amazonaws.com/stage-hotelcontentsyndication/spot_auto_scaling+(1).png)
+![hybrid strategy depiction](https://github.com/maingi4/spotOptimizer/blob/master/Content/hybrid_auto_scaling.png)
 
 There are two ways of doing this, one which is described in an AWS blog here: <https://aws.amazon.com/blogs/compute/an-ec2-spot-architecture-for-web-applications/>
 
