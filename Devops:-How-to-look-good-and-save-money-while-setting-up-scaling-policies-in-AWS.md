@@ -1,3 +1,6 @@
+Devops: How to look good and save money while setting up scaling policies in AWS
+================================================================================
+
 Setting up scaling can be dead simple or heavily complicated, chances are that if you've agreed with any of those statements, you are doing something wrong! 
 Scaling an application effectively has many facets and it usually starts with the application itself, a devops or a developer can’t do this alone. In this post I’m going to assume you have scaling in place, instead I’m going to talk about how (and where) to leverage AWS spot instances in your scaling strategy to scale effectively while reducing risk to near zero using spot instances.
 
@@ -55,7 +58,7 @@ Manual Adjustments of Spot Instance Schedules
 
 This is an issue introduced by the time based spot instance strategy and is probably why AWS dpes not recommend this approach. The basic cloud mantra is to do everything automatically, however if the load changes frequently for your application, manual intervention will be required time to time to adjust the auto scale schedules to add the appropriate number of spot instances at any given hour, and of course manual adjustments can only be so accurate all the time.
 
-As I faced this problem and being unable to accept the AWS recommended approach for a stricter on-demand scaling policy (as its too risky for me) I am making an open source project to measure past metrics and predict a spot schedule for the day, you can check it out here: <https://github.com/maingi4/spotOptimizer> , depending on when you read this article I will have proper documentation and guides to get you up and running, basically I am doing this for my company but they allowed me to make it open source.
+As I faced this problem and being unable to accept the AWS recommended approach for a stricter on-demand scaling policy (as its too risky for me) I am making an open source project to measure past metrics and predict a spot schedule for the day, you can check it out here: <https://github.com/maingi4/spotOptimizer> , check out its wiki to get you started here: <https://github.com/maingi4/spotOptimizer/wiki>, I am doing this for my company but they allowed me to make it open source.
 
 Which Applications are fit for Spot Servers?
 --------------------------------------------
