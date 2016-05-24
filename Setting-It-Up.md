@@ -656,7 +656,7 @@ Now if you decided to do away with creating the API, just make the API Lambda fu
 
 4.  Put in the Cron expression or whatever schedule you like, the API should run at least once a day, running it more times won’t harm but might not benefit either. Cron expression example:
 
-`30 06 \* \* ? \* // runs it 6:30AM everyday UTC time.`
+`30 06 * * ? * // runs it 6:30AM everyday UTC time.`
 
 1.  Add Target as a Lambda Function.
 
