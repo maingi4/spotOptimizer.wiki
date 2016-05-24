@@ -111,13 +111,15 @@ Creating the Lambda Function
     };
 ```
 
-1.  Put in the correct AWS access key and secret, this key must have an appropriate policy attached to it, and a sample policy doc is in this document in the previous section.
+18.  Put in the correct AWS access key and secret, this key must have an appropriate policy attached to it, and a sample policy doc is in this document in the previous section.
 
-2.  Click on “Save and Test”.
+19.  Click on “Save and Test”.
 
-3.  Scroll down to the bottom of the page in the same screen to see the test results, if you see a JSON depicting schedules, you are done, if you see errors, look at its details, if the inner most error says something like “Rate Exceeded”, then you are fine, just run it again, your account has a lower threshold of rate at which AWS API can be called, just hit it twice or thrice and you should see success, the scheduler that we’ll make to call this function will do retries on its own.
+20.  Scroll down to the bottom of the page in the same screen to see the test results, if you see a JSON depicting schedules, you are done, if you see errors, look at its details, if the inner most error says something like “Rate Exceeded”, then you are fine, just run it again, your account has a lower threshold of rate at which AWS API can be called, just hit it twice or thrice and you should see success, the scheduler that we’ll make to call this function will do retries on its own.
 
-Now you have the Lambda function ready, next up is setting up the API gateway.
+The API needs metric data for "GroupDesiredCapacity" of the auto scale groups, both on demand and spot ones. The latter data is required minimum for the number of days that you have defined in the request to look back to, e.g. if you tell the API to look back till 3 days to compute spot schedules, it will need data for 3 days. In case you just enabled this metric, you will have to wait for 3 days before you can do anything else with this API. You will get an error stating something like "Not enough data" when this happens. The API will enable this metric for you if you pasted the default policy doc mentioned in the previous topic.
+
+Now you have the Lambda function ready, next up is setting up the API gateway. 
 
 Setting up the API Gateway
 --------------------------
