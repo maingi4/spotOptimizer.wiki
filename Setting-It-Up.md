@@ -137,7 +137,7 @@ Click on “Import from Swagger” and paste this JSON there:
 {
   "swagger": "2.0",
   "info": {
-    "version": "2016-05-19T07:50:05Z",
+    "version": "2016-05-31T11:10:20Z",
     "title": "spotOptimizerAPI"
   },
   "host": "",
@@ -201,9 +201,9 @@ Click on “Import from Swagger” and paste this JSON there:
               }
             }
           },
+          "uri": "arn:aws:apigateway:us-east-1:lambda:path/2015-03-31/functions/arn:aws:lambda:us-east-1:261754163789:function:spotOptimizer/invocations",
           "passthroughBehavior": "when_no_match",
           "httpMethod": "POST",
-          "uri": "arn:aws:apigateway:us-east-1:lambda:path/2015-03-31/functions/arn:aws:lambda:us-east-1:261754163789:function:spotOptimizerAPI/invocations",
           "type": "aws"
         }
       }
@@ -490,6 +490,12 @@ Click on “Import from Swagger” and paste this JSON there:
         },
         "maxSpotPerHour": {
           "type": "integer"
+        },
+        "enableTrafficPrediction": {
+          "type": "boolean"
+        },
+        "trafficPredictionLoadBalancerName": {
+          "type": "string"
         },
         "scalesOn": {
           "type": "object",
